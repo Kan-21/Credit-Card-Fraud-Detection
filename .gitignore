@@ -1,0 +1,64 @@
+# Raw and processed datasets
+data/*
+!data/README.md
+*.csv
+*.parquet
+*.delta
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# MLflow artifacts
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Spark artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Models
+models/
+*.pkl
+*.joblib
+
+# Credentials and environment variables
+.env
+.env.*
+.databrickscfg
+credentials.json
+*.pem
+*.key
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
