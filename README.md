@@ -477,7 +477,7 @@ evaluation over accuracy alone.
 
 ## Author
 
-Kanwar
+Kanwar Kandolha
 
 Master of Information Technology — Data Science
 
